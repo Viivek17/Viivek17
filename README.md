@@ -1,14 +1,10 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=220&section=header&text=Hi,%20I](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,50:243B55,100:4776E6\&height=220\&section=header\&text=Hi,%20I)'m%20Vivek%20Dhandare&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=220&section=header&text=Hi,%20I'm%20Vivek%20Dhandare&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=800&lines=B.Sc.+Data+Science+Student;Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Machine+Learning;AI+%26+Data+Analytics+Enthusiast;Turning+Data+Into+Insights+%F0%9F%9A%80](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=20\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=800\&lines=B.Sc.+Data+Science+Student;Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Machine+Learning;AI+%26+Data+Analytics+Enthusiast;Turning+Data+Into+Insights+%F0%9F%9A%80)"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=800&lines=B.Sc.+Data+Science+Student;Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Machine+Learning;AI+%26+Data+Analytics+Enthusiast"/>
 
-\<br>
-
-\<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="300"/>
-
-\</div>
+</div>
 
 ---
 
