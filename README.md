@@ -36,13 +36,13 @@ I love exploring datasets, discovering patterns, building intelligent applicatio
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Viivek17&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Viivek17&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" height="180"/>
 
-<img height="170" src="https://streak-stats.demolab.com?user=Viivek17&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Viivek17&theme=tokyonight&hide_border=true" height="180"/>
 
 <br><br>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Viivek17&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Viivek17&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" height="180"/>
 
 </div>
 
@@ -55,9 +55,6 @@ I love exploring datasets, discovering patterns, building intelligent applicatio
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Viivek17&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
-
----
-
 # 🎯 My Goals
 
 - Become a skilled Data Scientist.
